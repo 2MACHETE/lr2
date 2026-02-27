@@ -1,6 +1,7 @@
 module com.example.lr2 {
     requires javafx.controls;
     requires javafx.fxml;
+    requires java.sql;
 
 
     opens com.example.lr2 to javafx.fxml;
