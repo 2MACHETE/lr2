@@ -6,11 +6,17 @@
 <?import javafx.scene.effect.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
 
 <VBox alignment="TOP_CENTER" prefHeight="600.0" prefWidth="375.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lr2.HelloController">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
+   <Label fx:id="score" style="-fx-background-color: lightgrey;" text="0" textAlignment="CENTER" textFill="#21a439" visible="false">
+      <font>
+         <Font name="Impact" size="23.0" />
+      </font>
+   </Label>
    <Pane fx:id="gamePane" prefHeight="500.0" prefWidth="300.0" style="-fx-background-color: lightgrey;">
       <children>
          <Circle fx:id="ball" fill="#860479" layoutX="168.0" layoutY="250.0" onMouseClicked="#moveBallToRandomPosition" radius="18.0" stroke="BLACK" strokeType="INSIDE" visible="false">

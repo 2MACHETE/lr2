@@ -12,11 +12,14 @@ public class HelloController {
     public Circle ball;
     public Pane gamePane;
     public Button play;
+    public Label score;
+    int scoreint = 0;
 
     public void buttonClick() {
     ball.setVisible(true);
         ball.centerXProperty().bind(gamePane.layoutXProperty().divide(2));
         ball.centerYProperty().bind(gamePane.layoutYProperty().divide(2));
+        score.setVisible(true);
     }
 
     public void moveBallToRandomPosition() {
@@ -37,8 +40,9 @@ public class HelloController {
             newY = 15 + ball.getRadius() -
                     random.nextDouble() * (gamePane.getScaleY() - 7 * ball.getRadius());
         }
-
         ball.setCenterX(newX);
         ball.setCenterY(newY);
+        scoreint++;
+        score.setText(String.valueOf(scoreint));
     }
 }

@@ -12,7 +12,7 @@ public class HelloApplication extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 390, 615);
-        stage.setTitle("ball playin'");
+        stage.setTitle("aim trainer that S1mple uses");
         stage.setScene(scene);
         stage.show();
         stage.setResizable(false);
